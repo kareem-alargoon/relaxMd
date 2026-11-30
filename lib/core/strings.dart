@@ -121,6 +121,7 @@ class S {
 
   String themeName(String t) => switch (t) {
         'system' => _t('النظام', 'System'),
+        'white' => _t('أبيض', 'White'),
         'paper' => _t('ورق', 'Paper'),
         'sepia' => _t('بني', 'Sepia'),
         'dim' => _t('داكن', 'Dim'),

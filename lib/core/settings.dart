@@ -12,7 +12,7 @@ class AppSettings extends ChangeNotifier {
   final SharedPreferences _prefs;
 
   static const fonts = ['Noto Naskh Arabic', 'Amiri', 'Cairo', 'Tajawal'];
-  static const themes = ['system', 'paper', 'sepia', 'dim', 'night'];
+  static const themes = ['system', 'white', 'paper', 'sepia', 'dim', 'night'];
 
   /// Limits for the per-file zoom, which multiplies [fontSize].
   static const minZoom = 0.6;
