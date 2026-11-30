@@ -38,6 +38,17 @@ class ReaderPalette extends ThemeExtension<ReaderPalette> {
 }
 
 const Map<String, ReaderPalette> palettes = {
+  'white': ReaderPalette(
+    brightness: Brightness.light,
+    background: Color(0xFFFFFFFF),
+    text: Color(0xFF1F1F1F),
+    muted: Color(0xFF7A7A7A),
+    accent: Color(0xFF2F6F62),
+    card: Color(0xFFF4F4F4),
+    line: Color(0xFFE4E4E4),
+    highlight: Color(0xFFF2D98B),
+    currentHighlight: Color(0xFFF0A830),
+  ),
   'paper': ReaderPalette(
     brightness: Brightness.light,
     background: Color(0xFFF7F3EA),
